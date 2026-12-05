@@ -1,12 +1,12 @@
 /* home page */
 
 header {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Schibsted Grotesk", sans-serif;
     color: #D71E1E;
     justify-content: space-between;
     align-items: center;
     display: flex;
-    gap: 2rem;
+    gap: 1rem;
     white-space: nowrap;
     margin-bottom: 5rem;
 }
@@ -14,6 +14,10 @@ header {
 header p {
     font-weight: bold;
     font-size: 32px;
+}
+header a {
+    color: #D71E1E;
+    text-decoration: none;
 }
 
 nav ul {
@@ -42,7 +46,8 @@ body {
     max-width: 80rem;
     margin: 0 auto;
     gap: 64rem;
-}
+    font-family: "Schibsted Grotesk", sans-serif;
+  }
 
 main {
     width: 100%;
@@ -97,12 +102,12 @@ main {
 
 h1 {
     font-size: 40px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: Schibsted Grotesk;
 }
 
 .description p {
     font-size: 24px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Schibsted Grotesk", sans-serif;
 }
 
 /* linea divisoria con titolo "designer" */
@@ -116,7 +121,7 @@ h1 {
 
 .section-title h2 {
     color: #D71E1E;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Schibsted Grotesk", sans-serif;
     font-size: 24px;
     white-space: nowrap;
 }
@@ -178,7 +183,7 @@ img {
     padding: 1rem;
     background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
     color: #fff;
-    font: bold 1.25rem Arial, Helvetica, sans-serif;
+    font: bold 1.25rem Arial, "Schibsted Grotesk", sans-serif;;
     opacity: 0;
     transition: opacity 0.4s ease;
 }
@@ -200,9 +205,12 @@ img {
 /* footer */
 
 footer {
+    width: 100vw;
+    box-sizing: border-box;
     margin-top: 3rem;
-    padding: 1.5rem 1rem;
-    font-family: Arial, Helvetica, sans-serif;
+    margin-left: calc(50% - 50vw);
+    padding: 1.5rem 3rem;
+    font-family: "Schibsted Grotesk", sans-serif;
     background-color: #eae7e0;
     display: flex;
     justify-content: space-between;
@@ -240,7 +248,7 @@ footer {
 .designer1 {
 display: flex;
 align-items: flex-start;
-gap: 70px;
+gap: 120px;
 }
 
 .designer1 img {
@@ -252,10 +260,11 @@ margin-bottom: 50px;
 
 .designer1 h1{
     color: #D71E1E;
+    font-size: 96px;
 }
 
 .citazione1 .cit1 p {
-font-family: Arial, Helvetica, sans-serif;
+font-family: "Schibsted Grotesk", sans-serif;
 font-weight: bold;
 font-style: italic;
 color: #D71E1E;
@@ -264,26 +273,24 @@ font-size: 20px;
 
 .storia1 {
     margin: 50px 25px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Schibsted Grotesk", sans-serif;
 }
 
 .riga1 {
-    display: flex;
-    flex-direction: row;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     align-items: flex-start;
     gap: 25px;
     width: 100%;
     margin-bottom: 30px;
 }
 .riga1 h2 {
-    flex: 0 0 180px;
     font-size: 16px;
     margin: 0;
     font-weight: bold;
 }
 
 .testo1 {
-    flex: 1 1 0;
     min-width: 0;
     font-size: 18px;
     line-height: 1.5;
@@ -329,17 +336,17 @@ font-size: 20px;
 
 .grid2 .text2 {
     padding: 24px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Schibsted Grotesk", sans-serif;
 }
 
 .grid2 .text2 h2 {
-    margin: 0 0 16px;
+    margin: 0 0 5px;
     font-size: 18px;
     color: #000000;
 }
 
 .grid2 .text2 p {
-    margin: 0;
+    margin: 0 0 4px;
     margin-bottom: 13px;
     color: #777777;
 }
@@ -350,7 +357,7 @@ font-size: 20px;
 }
 
 .description3 {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Schibsted Grotesk", sans-serif;
     color: #D71E1E;
     font-size: 32px;
 }
@@ -365,7 +372,7 @@ font-size: 20px;
 
 .storia3 {
     margin: 50px 25px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Schibsted Grotesk", sans-serif;
 }
 
 .riga3 {
@@ -396,7 +403,7 @@ font-size: 20px;
 
 .storia4 {
     margin: 50px 0;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Schibsted Grotesk", sans-serif;
 }
 
 .riga4 {
@@ -430,7 +437,7 @@ font-size: 20px;
 .noi {
     display: flex;
     gap: 60px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Schibsted Grotesk", sans-serif;
 }
 
 .noi img {
@@ -458,7 +465,7 @@ font-size: 20px;
 /* pagina dettaglio prodotti */
 .introprodotti p {
     font-size: 12px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Schibsted Grotesk", sans-serif;
     font-weight: bold;
     color: #505050;
     margin-bottom: 32px;
@@ -469,7 +476,7 @@ font-size: 20px;
 }
 
 .descriptionprodotti {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Schibsted Grotesk", sans-serif;
     color: #D71E1E;
     font-size: 32px;
     margin-bottom: 100px;
@@ -482,14 +489,14 @@ font-size: 20px;
 .DISEGNO {
     display: flex;
     gap: 60px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Schibsted Grotesk", sans-serif;
     margin-bottom: 30px;
 }
 
 .DISEGNO img {
     width: 48%;
     flex: 0 0 48%;
-    height: auto;
+    height: 50%;
 }
 
 .DISEGNO h1 {
@@ -518,7 +525,7 @@ font-size: 20px;
   gap: 50px 40px;
   background-color: #f4f3f1;
   padding: 40px;
-  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-family: "Schibsted Grotesk", sans-serif;
   font-size: 14px;
   color: #6e6d68;
   width: 100%;
@@ -590,7 +597,7 @@ font-size: 20px;
 
 .grid4 .text4 {
     padding: 24px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Schibsted Grotesk", sans-serif;
 }
 
 .grid4 .text4 h2 {
@@ -655,16 +662,27 @@ font-size: 20px;
     .riga4 {
         grid-template-columns: 38% minmax(0, 1fr);
     }
+
+    .designer1 h1 {
+        font-size: 3.5rem;
+    
+    }
+    .designer1 {
+        gap: 24px;
+    }
 }
 
 @media (max-width: 48rem) {
+    .intro {
+        grid-template-columns: 1fr;
+    }
     .grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 1rem;
     }
 
     .riga1 {
-        flex-direction: column;
+        grid-template-columns: 1fr;
         gap: 1rem;
     }
 
@@ -695,6 +713,14 @@ font-size: 20px;
         width: 100%;
         flex-basis: auto;
     }
+
+    .designer1 h1 {
+        font-size: 2.5rem;
+    }
+
+    .designer1 {
+      gap: 40px;
+    }
 }
 
 @media (max-width: 600px) {
@@ -722,7 +748,7 @@ font-size: 20px;
         gap: 0.75rem;
     }
 
-    .noi > img {
+    .noi img {
         width: 30%;
         flex: 0 0 30%;
         height: auto;
@@ -790,6 +816,7 @@ font-size: 20px;
     footer {
         padding: 1rem;
         gap: 0.75rem;
+        margin-left: calc(50% - 50vw);
     }
 
     .social {
@@ -809,7 +836,9 @@ font-size: 20px;
     .copyright p {
         font-size: 0.625rem;
     }
+    
 }
+
 
 @media (max-width: 600px) {
     .scheda-tecnica {
