@@ -53,6 +53,10 @@ main {
     width: 100%;
 }
 
+nav a[aria-current="page" ] {
+    font-weight: bold;
+}
+
 /* carosello img*/
 
 .head img {
